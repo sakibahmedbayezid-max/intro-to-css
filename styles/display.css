@@ -1,0 +1,28 @@
+article{
+
+    background-color: rgb(117, 123, 120);
+}
+
+h2{
+
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+
+#second-article{
+
+    /* display: none; */
+
+    visibility: hidden;
+}
+
+span{
+
+    color: chocolate;
+    display: inline-block;
+    height: 50px;
+    width: 200px;
+    border: 5px solid red;
+}

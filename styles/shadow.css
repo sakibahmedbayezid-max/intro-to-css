@@ -1,0 +1,21 @@
+.blog{
+
+    background-color: salmon;
+    width: 400px;
+    margin: 30px;
+    padding: 10px;
+    box-shadow: 20px 20px 10px black;
+}
+
+#header{
+
+    background-color: violet;
+    height: 300px;
+    text-align: center;
+    padding: 50px;
+    background-image: url(gub\ logo.png);
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* background-size: cover; */
+    height: 1200px;
+}
